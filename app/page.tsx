@@ -19,8 +19,7 @@ export default function Home() {
       <main>
         <section className="about-hero wrap" id="about">
           <div className="eyebrow">
-            <span className="status-dot" /> OPEN TO SOFTWARE ENGINEERING
-            OPPORTUNITIES
+            <span className="status-dot" /> SOFTWARE ENGINEER AT MASTERCARD
           </div>
           <div className="about-opening with-portrait">
             <div className="about-copy">
